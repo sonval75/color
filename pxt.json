@@ -1,0 +1,27 @@
+{
+    "name": "Color",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*",
+        "Acebott": "github:ACEBOTTteam/Acebott#1ab804277bad7c135ca5ef32f4de05fbc8f654b7",
+        "pxt-PlanetX": "github:elecfreaks/pxt-planetx#v1.6.14"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "9.0.13",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
